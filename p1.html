@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keindahan Alam Pantai</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@11.6.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sky-blue: #87CEEB;
+            --deep-ocean: #0077be;
+            --sand: #f4e4bc;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--sky-blue);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.9) !important;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            color: var(--deep-ocean) !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1353&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+
+        /* Section Title */
+        .section-title {
+            color: var(--white);
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 600;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        /* Card Customization */
+        .card {
+            border: none;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Gallery Placeholder Styles */
+        .gallery-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .gallery-img:hover {
+            opacity: 0.8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-ocean);
+            color: white;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+
+        .btn-primary {
+            background-color: var(--deep-ocean);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #005fa3;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">PantaiIndah</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinasi">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container">
+            <h1 class="display-1">Jelajahi Surga Pesisir</h1>
+            <p class="lead fs-3">Nikmati kedamaian di bawah langit biru yang tak berujung.</p>
+            <a href="#destinasi" class="btn btn-light btn-lg rounded-pill px-5 mt-3">Lihat Destinasi</a>
+        </div>
+    </header>
+
+    <!-- Destinasi Terpopuler -->
+    <section class="container py-5" id="destinasi">
+        <h2 class="section-title">Destinasi Terpopuler</h2>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Pantai Putih">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pantai Pasir Putih</h5>
+                        <p class="card-text text-muted">Kelembutan pasir putih yang berpadu dengan jernihnya air laut biru.</p>
+                        <button class="btn btn-primary rounded-pill">Detail</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1506929194767-12499d63c631?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Matahari Terbenam">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Teluk Matahari Terbenam</h5>
+                        <p class="card-text text-muted">Saksikan perpaduan warna jingga dan biru saat matahari mulai tenggelam.</p>
+                        <button class="btn btn-primary rounded-pill">Detail</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Pulau Karang">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Gugusan Pulau Karang</h5>
+                        <p class="card-text text-muted">Keindahan bawah laut dan tebing karang yang mempesona bagi para petualang.</p>
+                        <button class="btn btn-primary rounded-pill">Detail</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Pemandangan -->
+    <section class="container py-5" id="galeri">
+        <h2 class="section-title">Galeri Foto Alam</h2>
+        <div class="row">
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="gallery-wrapper">
+                    
+                    <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=300&q=80" class="gallery-img shadow" alt="Pemandangan 1">
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                
+                <img src="https://images.unsplash.com/photo-1520931061294-7ca38eb566a9?auto=format&fit=crop&w=300&q=80" class="gallery-img shadow" alt="Pemandangan 2">
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                
+                <img src="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?auto=format&fit=crop&w=300&q=80" class="gallery-img shadow" alt="Pemandangan 3">
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                
+                <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=300&q=80" class="gallery-img shadow" alt="Pemandangan 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / Kontak -->
+    <section class="container py-5" id="kontak">
+        <div class="bg-white p-5 rounded-3 shadow text-center">
+            <h2 class="mb-4">Ingin Mendapatkan Info Destinasi Terbaru?</h2>
+            <p class="mb-4 text-muted">Berlangganan buletin kami untuk penawaran eksklusif dan tips perjalanan.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Masukkan email Anda" aria-label="Email">
+                        <button class="btn btn-primary px-4" type="button">Daftar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Tentang Kami</h5>
+                    <p class="small text-light">Kami berdedikasi untuk mempromosikan keindahan alam pesisir nusantara secara berkelanjutan.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Tautan Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none small">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-white text-decoration-none small">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="text-white text-decoration-none small">Bantuan</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Ikuti Kami</h5>
+                    <p class="small">Instagram | Facebook | Twitter</p>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="small mb-0">&copy; 2024 PantaiIndah. Dibuat dengan cinta untuk alam.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@11.6.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
